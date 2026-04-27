@@ -3,161 +3,161 @@ const industryContent = {
     ecommerce: {
         name: "Comerç Electrònic",
         ideas: {
-            promotional: ["Oferta del dia", "Flash sale", "Descuento por volumen", "Envío gratis"],
-            educational: ["Consells de compra", "Com triar producte", "Guía de tames", "Comparativa productes"],
-            entertaining: ["Trending productos", "Fails de compra divertits", "Testimonios de clients", "Unboxing"],
-            testimonial: ["Review de client", "Caso de éxito", "Antes y después", "Historia de cliente"],
-            "behind-the-scenes": ["Proceso de empaque", "Equipo en acción", "Almacén", "Preparación de pedidos"],
-            tips: ["5 errores a evitar", "Cómo ahorrar en compras", "Mejores marcas", "Tendencias 2024"]
+            promotional: ["Oferta del dia", "Flash sale", "Descompte per volum", "Enviament gratis"],
+            educational: ["Consells de compra", "Com triar producte", "Guia de talles", "Comparativa de productes"],
+            entertaining: ["Productes trending", "Fails de compra divertits", "Testimonis de clients", "Unboxing"],
+            testimonial: ["Ressenya de client", "Cas d'èxit", "Abans i després", "Història de client"],
+            "behind-the-scenes": ["Procés d'embalatge", "Equip en acció", "Almacén", "Preparació de comandes"],
+            tips: ["5 errors a evitar", "Com estalviar en compres", "Millors marques", "Tendències 2024"]
         },
         calendarTasks: [
-            "Publicar producto destacado",
+            "Publicar producte destacat",
             "Oferta especial",
-            "Consejo de compra",
-            "Testimonio de cliente",
-            "Detrás de cámaras",
-            "Trending del mercado",
-            "Giveaway"
+            "Consell de compra",
+            "Testimoni de client",
+            "Darrere de les càmeres",
+            "Trending del mercat",
+            "Rifa"
         ]
     },
     restaurant: {
         name: "Restauració",
         ideas: {
-            promotional: ["Menú del día", "Happy hour", "Oferta en menú", "Promoción de bebidas"],
-            educational: ["Receta fácil", "Origen del plato", "Tips culinarios", "Maridaje de vinos"],
-            entertaining: ["Plato viral", "Fails culinarios", "Competencia entre chefs", "Reacciones a comida"],
-            testimonial: ["Cliente satisfecho", "Experiencia memorable", "Fiesta privada", "Evento especial"],
-            "behind-the-scenes": ["Cocina en acción", "Preparación de comida", "Equipo de trabajo", "Recepción"],
-            tips: ["Platos de temporada", "Conservación de alimentos", "Presentación", "Maridajes perfectos"]
+            promotional: ["Menú del dia", "Happy hour", "Oferta al menú", "Promoció de begudes"],
+            educational: ["Recepta fàcil", "Origen del plat", "Consells culinaris", "Maridatge de vins"],
+            entertaining: ["Plat viral", "Fails culinaris", "Competència entre xefs", "Reaccions a la menjada"],
+            testimonial: ["Client satisfet", "Experiència memorable", "Festa privada", "Esdeveniment especial"],
+            "behind-the-scenes": ["Cuina en acció", "Preparació de menjada", "Equip de treball", "Recepció"],
+            tips: ["Plats de temporada", "Conservació d'aliments", "Presentació", "Mariatges perfectes"]
         },
         calendarTasks: [
-            "Plato especial de hoy",
-            "Consejo gastronómico",
-            "Receta paso a paso",
-            "Testimonio de cliente",
-            "Backstage del restaurante",
+            "Plat especial d'avui",
+            "Consell gastronòmic",
+            "Recepta pas a pas",
+            "Testimoni de client",
+            "Darrere de les càmeres del restaurant",
             "Oferta especial",
-            "Evento próximo"
+            "Proper esdeveniment"
         ]
     },
     fitness: {
         name: "Fitness i Salut",
         ideas: {
-            promotional: ["Membresía especial", "Clase gratuita", "Descuento en nutrición", "Pack de sesiones"],
-            educational: ["Ejercicio del día", "Rutina de entrenamiento", "Nutrición", "Recuperación"],
-            entertaining: ["Transformación de cliente", "Reto de fitness", "Comparación de fuerza", "Competencia"],
-            testimonial: ["Testimonio de alumno", "Antes y después", "Historias de superación", "Casos de éxito"],
-            "behind-the-scenes": ["Entrenamiento personal", "Clases en vivo", "Equipo del gimnasio", "Instalaciones"],
-            tips: ["Errores comunes", "Dieta para hipertrofia", "Descanso", "Motivación"]
+            promotional: ["Membresia especial", "Classe gratuïta", "Descompte en nutrició", "Pack de sessions"],
+            educational: ["Exercici del dia", "Rutina d'entrenament", "Nutrició", "Recuperació"],
+            entertaining: ["Transformació de client", "Repte de fitness", "Comparació de força", "Competència"],
+            testimonial: ["Testimoni d'alumne", "Abans i després", "Històries de superació", "Cases d'èxit"],
+            "behind-the-scenes": ["Entrenament personal", "Classes en directe", "Equip del gimnàs", "Instal·lacions"],
+            tips: ["Errors comuns", "Dieta per a hipertròfia", "Descans", "Motivació"]
         },
         calendarTasks: [
-            "Ejercicio recomendado",
-            "Rutina del día",
-            "Consejo nutricional",
-            "Transformación cliente",
-            "Sesión en directo",
-            "Promoción especial",
-            "Motivación del día"
+            "Exercici recomanat",
+            "Rutina del dia",
+            "Consell nutricional",
+            "Transformació client",
+            "Sessió en directe",
+            "Promoció especial",
+            "Motivació del dia"
         ]
     },
     beauty: {
-        name: "Belleza y Cosmética",
+        name: "Bellesa i Cosmètica",
         ideas: {
-            promotional: ["Producto destacado", "Kit de belleza", "Descuento en línea", "Oferta del mes"],
-            educational: ["Tutorial de maquillaje", "Skincare básico", "Cuidado del cabello", "Tips de belleza"],
-            entertaining: ["Reto de maquillaje", "Fails de belleza", "Tendencias virales", "Comparativas"],
-            testimonial: ["Review de producto", "Transformación con makeup", "Reseña de cliente", "Testimonio"],
-            "behind-the-scenes": ["Día en el spa", "Proceso de elaboración", "Equipo de trabajo", "Laboratorio"],
-            tips: ["Rutina matinal", "Productos recomendados", "Tipos de piel", "Trucos de belleza"]
+            promotional: ["Producte destacat", "Kit de bellesa", "Descompte en línia", "Oferta del mes"],
+            educational: ["Tutorial de maquillatge", "Skincare bàsic", "Cura del cabell", "Consells de bellesa"],
+            entertaining: ["Repte de maquillatge", "Fails de bellesa", "Tendències virals", "Comparatives"],
+            testimonial: ["Ressenya de producte", "Transformació amb maquillatge", "Opinió de client", "Testimoni"],
+            "behind-the-scenes": ["Dia al spa", "Procés d'elaboració", "Equip de treball", "Laboratori"],
+            tips: ["Rutina matinal", "Productes recomanats", "Tipus de pell", "Trucs de bellesa"]
         },
         calendarTasks: [
-            "Tutorial de maquillaje",
-            "Consejo de skincare",
-            "Producto recomendado",
-            "Review de cliente",
-            "Detrás de cámaras",
+            "Tutorial de maquillatge",
+            "Consell de skincare",
+            "Producte recomanat",
+            "Ressenya de client",
+            "Darrere de les càmeres",
             "Oferta especial",
-            "Tendencia de belleza"
+            "Tendència de bellesa"
         ]
     },
     technology: {
         name: "Tecnologia",
         ideas: {
-            promotional: ["Lanzamiento de producto", "Descuento en tech", "Bundle especial", "Oferta limitada"],
-            educational: ["Tutorial tech", "Cómo usar", "Comparación de productos", "Tips tecnológicos"],
-            entertaining: ["Unboxing", "Test de velocidad", "Fail de tech", "Trending tech"],
-            testimonial: ["Review de usuario", "Caso de uso", "Experiencia con producto", "Opinión de experto"],
-            "behind-the-scenes": ["Desarrollo del producto", "Equipo tech", "Proceso de fabricación", "Oficina"],
-            tips: ["Seguridad digital", "Mantenimiento", "Actualizaciones", "Apps recomendadas"]
+            promotional: ["Llançament de producte", "Descompte en tecnologia", "Pack especial", "Oferta limitada"],
+            educational: ["Tutorial tecnològic", "Com usar", "Comparació de productes", "Consells tecnològics"],
+            entertaining: ["Unboxing", "Test de velocitat", "Fail de tecnologia", "Tecnologia trending"],
+            testimonial: ["Ressenya d'usuari", "Cas d'ús", "Experiència amb producte", "Opinió d'expert"],
+            "behind-the-scenes": ["Desenvolupament del producte", "Equip tecnològic", "Procés de fabricació", "Oficina"],
+            tips: ["Seguretat digital", "Manteniment", "Actualitzacions", "Apps recomanades"]
         },
         calendarTasks: [
             "Gadget del mes",
-            "Tutorial técnico",
-            "Reseña de producto",
+            "Tutorial tècnic",
+            "Opinió de producte",
             "Unboxing",
-            "Detrás de cámaras",
+            "Darrere de les càmeres",
             "Oferta especial",
-            "Noticia tecnológica"
+            "Noticia tecnològica"
         ]
     },
     education: {
         name: "Educació",
         ideas: {
-            promotional: ["Inscripción abierta", "Descuento en cursos", "Beca especial", "Promo semestral"],
-            educational: ["Lección del día", "Tips de estudio", "Explicación de tema", "Consejo académico"],
-            entertaining: ["Estudiante destacado", "Logros académicos", "Competencia estudiantil", "Vida en campus"],
-            testimonial: ["Egresado exitoso", "Experiencia de alumno", "Caso de éxito", "Transformación"],
-            "behind-the-scenes": ["Clase en vivo", "Instalaciones", "Profesores en acción", "Día en la escuela"],
-            tips: ["Técnicas de estudio", "Preparación para exámenes", "Gestión del tiempo", "Motivación"]
+            promotional: ["Inscripció oberta", "Descompte en cursos", "Beca especial", "Promo semestral"],
+            educational: ["Lliçó del dia", "Consells d'estudi", "Explicació de tema", "Consell acadèmic"],
+            entertaining: ["Alumne destacat", "Assoliments acadèmics", "Competència estudiantil", "Vida al campus"],
+            testimonial: ["Graduat exitós", "Experiència d'alumne", "Cas d'èxit", "Transformació"],
+            "behind-the-scenes": ["Classe en directe", "Instal·lacions", "Professors en acció", "Dia a l'escola"],
+            tips: ["Tècniques d'estudi", "Preparació per a exàmens", "Gestió del temps", "Motivació"]
         },
         calendarTasks: [
-            "Consejo educativo",
-            "Lección del día",
-            "Logro estudiantil",
-            "Testimonio de alumno",
-            "Recorrido por campus",
-            "Promoción especial",
-            "Evento educativo"
+            "Consell educatiu",
+            "Lliçó del dia",
+            "Assoliment estudiantil",
+            "Testimoni d'alumne",
+            "Recorregut pel campus",
+            "Promoció especial",
+            "Esdeveniment educatiu"
         ]
     },
     "real-estate": {
         name: "Immobiliari",
         ideas: {
-            promotional: ["Propiedad destacada", "Oferta especial", "Descuento por inversión", "Promo de temporada"],
-            educational: ["Consejos de compra", "Inversión inmobiliaria", "Hipotecas", "Tramitología"],
-            entertaining: ["Casa de lujo", "Transformación de propiedad", "Barrios trending", "Viviendas peculiares"],
-            testimonial: ["Cliente satisfecho", "Historia de compra", "Transformación de casa", "Éxito de venta"],
-            "behind-the-scenes": ["Visita de inmueble", "Proceso de venta", "Equipo en acción", "Oficina"],
-            tips: ["Red flags en compra", "Mejoras que suben precio", "Ubicaciones ideales", "Inversión inteligente"]
+            promotional: ["Propietat destacada", "Oferta especial", "Descompte per inversió", "Promo de temporada"],
+            educational: ["Consells de compra", "Inversió immobiliària", "Hipoteques", "Tramitologia"],
+            entertaining: ["Casa de luxe", "Transformació de propietat", "Barris trending", "Habitatges peculiars"],
+            testimonial: ["Client satisfet", "Història de compra", "Transformació de casa", "Èxit de venda"],
+            "behind-the-scenes": ["Visita de propietat", "Procés de venda", "Equip en acció", "Oficina"],
+            tips: ["Banderes vermelles en compra", "Millores que pugen preu", "Ubicacions ideals", "Inversió intel·ligent"]
         },
         calendarTasks: [
-            "Propiedad en venta",
-            "Consejo inmobiliario",
+            "Propietat en venda",
+            "Consell immobiliari",
             "Tour virtual",
-            "Testimonio de cliente",
-            "Detrás de cámaras",
+            "Testimoni de client",
+            "Darrere de les càmeres",
             "Oferta especial",
-            "Proyección inmobiliaria"
+            "Projecció immobiliària"
         ]
     },
     marketing: {
         name: "Marketing",
         ideas: {
-            promotional: ["Servicio destacado", "Descuento en estrategia", "Paquete especial", "Oferta limitada"],
-            educational: ["Estrategia de marketing", "SEO tips", "Redes sociales", "Analytics"],
-            entertaining: ["Caso viral", "Fail de marketing", "Tendencias de marketing", "Experimento"],
-            testimonial: ["Cliente satisfecho", "Caso de éxito", "ROI de campaña", "Transformación"],
-            "behind-the-scenes": ["Sesión de brainstorming", "Equipo en reunión", "Creación de contenido", "Oficina"],
-            tips: ["Email marketing", "Copywriting", "A/B testing", "Presupuesto de ads"]
+            promotional: ["Servei destacat", "Descompte en estratègia", "Paquet especial", "Oferta limitada"],
+            educational: ["Estratègia de marketing", "Consells SEO", "Xarxes socials", "Analítica"],
+            entertaining: ["Cas viral", "Fail de marketing", "Tendències de marketing", "Experiment"],
+            testimonial: ["Client satisfet", "Cas d'èxit", "ROI de campanya", "Transformació"],
+            "behind-the-scenes": ["Sessió de brainstorming", "Equip en reunió", "Creació de contingut", "Oficina"],
+            tips: ["Email marketing", "Copywriting", "Prova A/B", "Pressupost de publicitat"]
         },
         calendarTasks: [
-            "Estrategia del mes",
-            "Tips de marketing",
-            "Caso de éxito",
-            "Análisis de tendencia",
-            "Detrás de cámaras",
+            "Estratègia del mes",
+            "Consells de marketing",
+            "Cas d'èxit",
+            "Anàlisi de tendència",
+            "Darrere de les càmeres",
             "Oferta especial",
-            "Consejo de publicidad"
+            "Consell de publicitat"
         ]
     }
 };
@@ -166,11 +166,11 @@ const industryContent = {
 const templates = [
     {
         id: 1,
-        name: "Plantilla Instagram - Promoción",
+        name: "Plantilla Instagram - Promoció",
         category: "instagram",
         type: "promotional",
         icon: "📱",
-        description: "Diseño vibrante para promociones en Instagram"
+        description: "Disseny vibrant per a promocions a Instagram"
     },
     {
         id: 2,
@@ -178,23 +178,23 @@ const templates = [
         category: "instagram",
         type: "carousel",
         icon: "📸",
-        description: "Perfecta para showcases de productos"
+        description: "Perfecta per a showcases de productes"
     },
     {
         id: 3,
-        name: "Plantilla Facebook - Evento",
+        name: "Plantilla Facebook - Esdeveniment",
         category: "facebook",
         type: "event",
         icon: "🎉",
-        description: "Anuncia tus eventos de forma atractiva"
+        description: "Anuncia els teus desenvolupaments de forma atractiva"
     },
     {
         id: 4,
-        name: "Plantilla Blog - Artículo",
+        name: "Plantilla Blog - Article",
         category: "blog",
         type: "article",
         icon: "📝",
-        description: "Formato profesional para artículos"
+        description: "Format professional per a articles"
     },
     {
         id: 5,
@@ -202,7 +202,7 @@ const templates = [
         category: "email",
         type: "newsletter",
         icon: "📧",
-        description: "Newsletter limpia y efectiva"
+        description: "Newsletter neta i efectiva"
     },
     {
         id: 6,
@@ -210,40 +210,40 @@ const templates = [
         category: "instagram",
         type: "story",
         icon: "📖",
-        description: "Para stories con impacto visual"
+        description: "Per a stories amb impacte visual"
     }
 ];
 
-// Gestión de navegación de secciones
+// Gestió de navegació de seccions
 document.querySelectorAll('.nav-btn').forEach(btn => {
     btn.addEventListener('click', function() {
         const sectionId = this.getAttribute('data-section');
         
-        // Remover clase active de todos los botones
+        // Remover classe active de tots els botons
         document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
         this.classList.add('active');
         
-        // Ocultar todas las secciones
+        // Amagar totes les seccions
         document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
         
-        // Mostrar la sección seleccionada
+        // Mostrar la secció seleccionada
         document.getElementById(sectionId).classList.add('active');
     });
 });
 
-// Generador de Calendario
+// Generador de Calendari
 document.getElementById('generate-calendar-btn')?.addEventListener('click', function() {
     const sector = document.getElementById('sector-select').value;
     
     if (!sector) {
-        alert('Por favor selecciona un sector');
+        alert('Si us plau selecciona un sector');
         return;
     }
     
-    // Mostrar calendario
+    // Mostrar calendari
     document.getElementById('calendar-output').style.display = 'grid';
     
-    // Generar calendario del mes actual
+    // Generar calendari del mes actual
     generateCalendar();
     generateTasks(sector);
 });
@@ -253,32 +253,32 @@ function generateCalendar() {
     const year = today.getFullYear();
     const month = today.getMonth();
     
-    // Actualizar título del mes
-    const monthName = new Date(year, month).toLocaleDateString('es-ES', { month: 'long', year: 'numeric' });
+    // Actualizar títol del mes
+    const monthName = new Date(year, month).toLocaleDateString('ca-ES', { month: 'long', year: 'numeric' });
     document.getElementById('current-month').textContent = monthName.charAt(0).toUpperCase() + monthName.slice(1);
     
-    // Obtener primer día del mes y número de días
+    // Obtenir primer dia del mes i nombre de dies
     const firstDay = new Date(year, month, 1).getDay();
     const daysInMonth = new Date(year, month + 1, 0).getDate();
     
-    // Generar días del calendario
+    // Generar dies del calendari
     const calendarGrid = document.getElementById('calendar-days');
     calendarGrid.innerHTML = '';
     
-    // Días vacíos al inicio
+    // Dies buits al inici
     for (let i = 0; i < firstDay; i++) {
         const emptyDay = document.createElement('div');
         emptyDay.style.opacity = '0.3';
         calendarGrid.appendChild(emptyDay);
     }
     
-    // Días del mes
+    // Dies del mes
     for (let day = 1; day <= daysInMonth; day++) {
         const dayEl = document.createElement('div');
         dayEl.className = 'calendar-day';
         dayEl.textContent = day;
         
-        // Marcar algunos días con contenido
+        // Marcar alguns dies amb contingut
         if (day % 3 === 0) {
             dayEl.classList.add('has-content');
         }
@@ -300,21 +300,21 @@ function generateTasks(sector) {
         taskEl.innerHTML = `
             <div class="task-info">
                 <h4>${task}</h4>
-                <p>Día ${index + 1} de cada semana</p>
+                <p>Dia ${index + 1} de cada setmana</p>
             </div>
-            <div class="task-status">Programado</div>
+            <div class="task-status">Programat</div>
         `;
         tasksList.appendChild(taskEl);
     });
 }
 
-// Generador de Ideas
+// Generador d'Idees
 document.getElementById('generate-ideas-btn')?.addEventListener('click', function() {
     const businessType = document.getElementById('business-type').value;
     const contentType = document.getElementById('content-type').value;
     
     if (!businessType || !contentType) {
-        alert('Por favor completa todos los campos');
+        alert('Si us plau completa tots els camps');
         return;
     }
     
@@ -334,8 +334,8 @@ function generateIdeas(businessType, contentType) {
         ideaCard.className = 'idea-card';
         
         const categories = [
-            'Promo', 'Educativo', 'Entretenimiento', 
-            'Testimonio', 'Backstage', 'Consejo'
+            'Promo', 'Educatiu', 'Entreteniment', 
+            'Testimoni', 'Darrere de càmeres', 'Consell'
         ];
         
         ideaCard.innerHTML = `
@@ -344,13 +344,13 @@ function generateIdeas(businessType, contentType) {
                 <span class="idea-icon">✨</span>
             </div>
             <h4>${idea}</h4>
-            <p>Idea de contenido ${contentType === 'promotional' ? 'promocional' : 
-                contentType === 'educational' ? 'educativo' : 
-                contentType === 'entertaining' ? 'de entretenimiento' : 
-                contentType === 'testimonial' ? 'de testimonio' :
-                contentType === 'behind-the-scenes' ? 'backstage' : 'de consejo'}</p>
+            <p>Idea de contingut ${contentType === 'promotional' ? 'promocional' : 
+                contentType === 'educational' ? 'educatiu' : 
+                contentType === 'entertaining' ? 'd\'entreteniment' : 
+                contentType === 'testimonial' ? 'de testimoni' :
+                contentType === 'behind-the-scenes' ? 'darrere de les càmeres' : 'de consell'}</p>
             <div class="idea-tips">
-                <strong>Consejo:</strong> Publica esta idea en horario de mayor actividad en redes
+                <strong>Consell:</strong> Publica aquesta idea en horari de major activitat a les xarxes
             </div>
         `;
         
@@ -360,7 +360,7 @@ function generateIdeas(businessType, contentType) {
     ideasContainer.style.display = 'block';
 }
 
-// Gestión de Plantilles
+// Gestió de Plantilles
 document.querySelectorAll('.filter-btn').forEach(btn => {
     btn.addEventListener('click', function() {
         document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
@@ -388,7 +388,7 @@ function renderTemplates(filter = 'all') {
                 <h4>${template.name}</h4>
                 <p>${template.description}</p>
                 <div class="template-actions">
-                    <button class="btn btn-secondary" onclick="previewTemplate(${template.id})">Previsualizar</button>
+                    <button class="btn btn-secondary" onclick="previewTemplate(${template.id})">Previsualitzar</button>
                     <button class="btn btn-primary" onclick="useTemplate(${template.id})">Usar</button>
                 </div>
             </div>
@@ -408,8 +408,8 @@ function previewTemplate(templateId) {
         <div class="template-preview" style="height: 300px; font-size: 80px;">
             ${template.icon}
         </div>
-        <p style="margin-top: 20px; color: #64748b;">Nombre de la plantilla: <strong>${template.name}</strong></p>
-        <p style="color: #64748b;">Descripción: ${template.description}</p>
+        <p style="margin-top: 20px; color: #64748b;">Nom de la plantilla: <strong>${template.name}</strong></p>
+        <p style="color: #64748b;">Descripció: ${template.description}</p>
     `;
     
     modal.style.display = 'flex';
@@ -424,20 +424,20 @@ function useTemplate(templateId) {
     const modalBody = document.getElementById('modal-body');
     modalBody.innerHTML = `
         <div class="template-editor-field">
-            <label>Título</label>
-            <input type="text" placeholder="Ingresa el título del contenido">
+            <label>Títol</label>
+            <input type="text" placeholder="Introdueix el títol del contingut">
         </div>
         <div class="template-editor-field">
-            <label>Descripción</label>
-            <textarea placeholder="Escribe tu descripción"></textarea>
+            <label>Descripció</label>
+            <textarea placeholder="Escriu la teva descripció"></textarea>
         </div>
         <div class="template-editor-field">
-            <label>Imagen</label>
+            <label>Imatge</label>
             <input type="file" accept="image/*">
         </div>
         <div class="template-editor-field">
-            <label>Hashtags</label>
-            <input type="text" placeholder="#hashtag1 #hashtag2">
+            <label>Etiquetes</label>
+            <input type="text" placeholder="#etiqueta1 #etiqueta2">
         </div>
     `;
     
@@ -448,14 +448,14 @@ function closeTemplateModal() {
     document.getElementById('template-modal').style.display = 'none';
 }
 
-// Cerrar modal al hacer clic fuera
+// Tancar modal al fer clic fora
 document.getElementById('template-modal')?.addEventListener('click', function(e) {
     if (e.target === this) {
         this.style.display = 'none';
     }
 });
 
-// Gestión de la Guía
+// Gestió de la Guia
 document.querySelectorAll('.step-header').forEach(header => {
     header.addEventListener('click', function() {
         const content = this.nextElementSibling;
@@ -471,28 +471,28 @@ document.querySelectorAll('.step-header').forEach(header => {
     });
 });
 
-// Renderizar plantillas al cargar
+// Renderitzar plantilles al carregat
 document.addEventListener('DOMContentLoaded', function() {
     renderTemplates('all');
     
-    // Simular que hay contenido guardado
-    console.log('ContentFlow cargado correctamente');
+    // Simular que hi ha contingut guardat
+    console.log('ContentFlow carregat correctament');
 });
 
-// Función para guardar progreso (simulada)
+// Funció per guardar progrés (simulada)
 function saveProgress() {
-    console.log('Progreso guardado');
-    alert('Tu progreso ha sido guardado');
+    console.log('Progrés guardat');
+    alert('El teu progrés ha estat guardat');
 }
 
-// Agregar eventos a botones de publicación
+// Afegir événements als botons de publicació
 window.publishContent = function() {
-    alert('¡Contenido publicado exitosamente!');
+    alert('¡Contingut publicat amb èxit!');
 };
 
 window.scheduleContent = function() {
-    const date = prompt('¿Cuándo deseas publicar? (YYYY-MM-DD)');
+    const date = prompt('¿Quan desitges publicar? (YYYY-MM-DD)');
     if (date) {
-        alert(`Contenido programado para ${date}`);
+        alert(`Contingut programat per a ${date}`);
     }
 };
