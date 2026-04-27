@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContentFlow - Plataforma de Gestió de Contingut</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Navegació lateral -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>ContentFlow</h1>
+                <p class="subtitle">Gestor Inteligent de Contingut</p>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-btn active" data-section="dashboard">📊 Dashboard</button>
+                <button class="nav-btn" data-section="calendar">📅 Calendari</button>
+                <button class="nav-btn" data-section="ideas">💡 Idees</button>
+                <button class="nav-btn" data-section="templates">🎨 Plantilles</button>
+                <button class="nav-btn" data-section="guide">📖 Guia</button>
+            </nav>
+        </aside>
+
+        <!-- Contingut principal -->
+        <main class="main-content">
+            <!-- Secció Dashboard -->
+            <section id="dashboard" class="section active">
+                <header class="section-header">
+                    <h2>Benvingut a ContentFlow</h2>
+                    <p>La plataforma que genera contingut per a tu</p>
+                </header>
+
+                <div class="welcome-grid">
+                    <div class="welcome-card">
+                        <div class="icon">📅</div>
+                        <h3>Calendario Automàtic</h3>
+                        <p>Planificació diària generada automàticament</p>
+                    </div>
+                    <div class="welcome-card">
+                        <div class="icon">💡</div>
+                        <h3>Idees Personalitzades</h3>
+                        <p>Recomanacions segons el teu negoci</p>
+                    </div>
+                    <div class="welcome-card">
+                        <div class="icon">🎨</div>
+                        <h3>Plantilles Intuitives</h3>
+                        <p>Dissenys ja fets, només omple-los</p>
+                    </div>
+                    <div class="welcome-card">
+                        <div class="icon">📖</div>
+                        <h3>Guia Pas a Pas</h3>
+                        <p>Manual complet per no perdre-te</p>
+                    </div>
+                </div>
+
+                <div class="quick-setup">
+                    <h3>Comença en 3 passos</h3>
+                    <div class="setup-steps">
+                        <div class="setup-step">
+                            <div class="step-number">1</div>
+                            <div>
+                                <h4>Defineix el teu sector</h4>
+                                <p>Selecciona el tipus de negoci per obtenir idees personalitzades</p>
+                            </div>
+                        </div>
+                        <div class="setup-step">
+                            <div class="step-number">2</div>
+                            <div>
+                                <h4>Configura el calendari</h4>
+                                <p>La plataforma genera una planificació automàtica per a tu</p>
+                            </div>
+                        </div>
+                        <div class="setup-step">
+                            <div class="step-number">3</div>
+                            <div>
+                                <h4>Publica amb plantilles</h4>
+                                <p>Omple les plantilles i publica directament</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Secció Calendari -->
+            <section id="calendar" class="section">
+                <header class="section-header">
+                    <h2>Calendari Automàtic</h2>
+                    <p>Planificació diària generada segons el teu sector</p>
+                </header>
+
+                <div class="calendar-setup">
+                    <div class="setup-form">
+                        <label for="sector-select">Selecciona el teu sector:</label>
+                        <select id="sector-select">
+                            <option value="">-- Triar sector --</option>
+                            <option value="ecommerce">Comerç Electrònic</option>
+                            <option value="restaurant">Restauració</option>
+                            <option value="fitness">Fitness i Salut</option>
+                            <option value="beauty">Bellesa i Cosmètica</option>
+                            <option value="technology">Tecnologia</option>
+                            <option value="education">Educació</option>
+                            <option value="real-estate">Immobiliàri</option>
+                            <option value="marketing">Marketing</option>
+                        </select>
+                        <button id="generate-calendar-btn" class="btn btn-primary">Generar Calendari</button>
+                    </div>
+                </div>
+
+                <div id="calendar-output" class="calendar-container" style="display: none;">
+                    <div class="calendar-month">
+                        <div class="calendar-header">
+                            <button class="calendar-nav">←</button>
+                            <h3 id="current-month"></h3>
+                            <button class="calendar-nav">→</button>
+                        </div>
+                        <div id="calendar-days" class="calendar-grid"></div>
+                    </div>
+
+                    <div class="calendar-tasks">
+                        <h3>Publicacions Programades</h3>
+                        <div id="tasks-list" class="tasks-list"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Secció Idees -->
+            <section id="ideas" class="section">
+                <header class="section-header">
+                    <h2>Generador de Contingut</h2>
+                    <p>Idees personalitzades adaptades al teu negoci</p>
+                </header>
+
+                <div class="ideas-setup">
+                    <div class="setup-form">
+                        <label for="business-type">Tipus de negoci:</label>
+                        <select id="business-type">
+                            <option value="">-- Seleccionar --</option>
+                            <option value="ecommerce">Comerç Electrònic</option>
+                            <option value="restaurant">Restauració</option>
+                            <option value="fitness">Fitness i Salut</option>
+                            <option value="beauty">Bellesa</option>
+                            <option value="technology">Tecnologia</option>
+                            <option value="education">Educació</option>
+                            <option value="real-estate">Immobiliàri</option>
+                            <option value="marketing">Marketing</option>
+                        </select>
+
+                        <label for="platform-select">Plataforma de publicació:</label>
+                        <select id="platform-select">
+                            <option value="">-- Seleccionar --</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="facebook">Facebook</option>
+                            <option value="linkedin">LinkedIn</option>
+                            <option value="tiktok">TikTok</option>
+                            <option value="blog">Blog</option>
+                        </select>
+
+                        <label for="content-type">Tipus de contingut:</label>
+                        <select id="content-type">
+                            <option value="">-- Seleccionar --</option>
+                            <option value="promotional">Promocional</option>
+                            <option value="educational">Educatiu</option>
+                            <option value="entertaining">Entreteniment</option>
+                            <option value="testimonial">Testimoni</option>
+                            <option value="behind-the-scenes">Backstage</option>
+                            <option value="tips">Consells</option>
+                        </select>
+
+                        <button id="generate-ideas-btn" class="btn btn-primary">Generar Idees</button>
+                    </div>
+                </div>
+
+                <div id="ideas-output" class="ideas-container" style="display: none;">
+                    <div id="ideas-grid" class="ideas-grid"></div>
+                </div>
+            </section>
+
+            <!-- Secció Plantilles -->
+            <section id="templates" class="section">
+                <header class="section-header">
+                    <h2>Plantilles de Disseny</h2>
+                    <p>Dissenys professionals que només has d'omplir</p>
+                </header>
+
+                <div class="templates-filter">
+                    <button class="filter-btn active" data-filter="all">Totes</button>
+                    <button class="filter-btn" data-filter="instagram">Instagram</button>
+                    <button class="filter-btn" data-filter="facebook">Facebook</button>
+                    <button class="filter-btn" data-filter="blog">Blog</button>
+                    <button class="filter-btn" data-filter="email">Email</button>
+                </div>
+
+                <div class="templates-grid">
+                    <!-- Les plantilles es generen dinàmicament -->
+                </div>
+            </section>
+
+            <!-- Secció Guia -->
+            <section id="guide" class="section">
+                <header class="section-header">
+                    <h2>Guia d'Utilització</h2>
+                    <p>Tot el que necessites saber pas a pas</p>
+                </header>
+
+                <div class="guide-content">
+                    <div class="guide-steps">
+                        <div class="guide-step">
+                            <div class="step-header">
+                                <h3>Pas 1: Configura el teu Perfil</h3>
+                                <span class="step-toggle">▼</span>
+                            </div>
+                            <div class="step-content" style="display: none;">
+                                <p>Per commençar, hem de conèixer el teu negoci:</p>
+                                <ul>
+                                    <li>Accedeix a la secció de Calendari</li>
+                                    <li>Selecciona el tipus de sector del teu negoci</li>
+                                    <li>Defineix la freqüència de publicació (diària, 3 vegades per setmana, etc.)</li>
+                                    <li>Guarda les teves preferències</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-step">
+                            <div class="step-header">
+                                <h3>Pas 2: Genera Idees de Contingut</h3>
+                                <span class="step-toggle">▼</span>
+                            </div>
+                            <div class="step-content" style="display: none;">
+                                <p>Obtén idees personalitzades per al teu negoci:</p>
+                                <ul>
+                                    <li>Vai a la secció de Generador de Contingut</li>
+                                    <li>Selecciona el tipus de plataforma (Instagram, Facebook, etc.)</li>
+                                    <li>Escull el tipus de contingut que vols (promocional, educatiu, etc.)</li>
+                                    <li>La plataforma et mostrarà idees adaptades al teu sector</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-step">
+                            <div class="step-header">
+                                <h3>Pas 3: Tria una Plantilla</h3>
+                                <span class="step-toggle">▼</span>
+                            </div>
+                            <div class="step-content" style="display: none;">
+                                <p>Selecciona una plantilla de disseny:</p>
+                                <ul>
+                                    <li>Accedeix a Plantilles de Disseny</li>
+                                    <li>Filtra per tipus de plataforma</li>
+                                    <li>Selecciona la plantilla que més t'agrada</li>
+                                    <li>Fes clic a "Previsualitzar" per veure com es veurà</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-step">
+                            <div class="step-header">
+                                <h3>Pas 4: Omple la Plantilla</h3>
+                                <span class="step-toggle">▼</span>
+                            </div>
+                            <div class="step-content" style="display: none;">
+                                <p>Personalitza la plantilla amb la teva informació:</p>
+                                <ul>
+                                    <li>Afegeix el teu títol i descripció</li>
+                                    <li>Puja les teves imatges o vídeos</li>
+                                    <li>Modifica els colors si ho desitges</li>
+                                    <li>Previsualitza el resultat final</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="guide-step">
+                            <div class="step-header">
+                                <h3>Pas 5: Publica el teu Contingut</h3>
+                                <span class="step-toggle">▼</span>
+                            </div>
+                            <div class="step-content" style="display: none;">
+                                <p>Publica el contingut a les teves plataformes:</p>
+                                <ul>
+                                    <li>Fes clic a "Publicar"</li>
+                                    <li>Selecciona en quina plataforma vols publicar</li>
+                                    <li>Programa la publicació per a una data/hora específica (opcional)</li>
+                                    <li>Confirma i publica!</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="guide-tips">
+                        <h3>💡 Consells Útils</h3>
+                        <div class="tips-grid">
+                            <div class="tip">
+                                <h4>Consistència</h4>
+                                <p>Publica amb regularitat per mantenir l'audiència interessada</p>
+                            </div>
+                            <div class="tip">
+                                <h4>Varietat</h4>
+                                <p>Alterna entre diferents tipus de contingut per mantenir-lo fresc</p>
+                            </div>
+                            <div class="tip">
+                                <h4>Engagement</h4>
+                                <p>Fes preguntes i interactua amb els teus seguidors</p>
+                            </div>
+                            <div class="tip">
+                                <h4>Analítica</h4>
+                                <p>Revisa les mètriques de les teves publicacions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal per a les plantilles -->
+    <div id="template-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <button class="modal-close">×</button>
+            <h2 id="modal-title">Plantilla</h2>
+            <div id="modal-body" class="template-editor">
+                <!-- Contingut dinàmic de la plantilla -->
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="closeTemplateModal()">Tancar</button>
+                <button class="btn btn-primary">Usar Plantilla</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
