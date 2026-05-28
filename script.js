@@ -2,6 +2,7 @@
 const industryContent = {
     ecommerce: {
         name: "Comerç Electrònic",
+        strategyTip: "Fes servir dates especials per maximitzar conversions en campanyes de comerç electrònic.",
         ideas: {
             promotional: ["Oferta del dia", "Flash sale", "Descompte per volum", "Enviament gratis"],
             educational: ["Consells de compra", "Com triar producte", "Guia de talles", "Comparativa de productes"],
@@ -22,6 +23,7 @@ const industryContent = {
     },
     restaurant: {
         name: "Restauració",
+        strategyTip: "Augmenta la presència local amb ofertes temporals i contingut visual de plats.",
         ideas: {
             promotional: ["Menú del dia", "Happy hour", "Oferta al menú", "Promoció de begudes"],
             educational: ["Recepta fàcil", "Origen del plat", "Consells culinaris", "Maridatge de vins"],
@@ -42,6 +44,7 @@ const industryContent = {
     },
     fitness: {
         name: "Fitness i Salut",
+        strategyTip: "Crea contingut motivador i sèries d'exercicis per fidelitzar seguidors.",
         ideas: {
             promotional: ["Membresia especial", "Classe gratuïta", "Descompte en nutrició", "Pack de sessions"],
             educational: ["Exercici del dia", "Rutina d'entrenament", "Nutrició", "Recuperació"],
@@ -62,6 +65,7 @@ const industryContent = {
     },
     beauty: {
         name: "Bellesa i Cosmètica",
+        strategyTip: "Utilitza tutorials curts per connectar amb el públic i mostrar productes en acció.",
         ideas: {
             promotional: ["Producte destacat", "Kit de bellesa", "Descompte en línia", "Oferta del mes"],
             educational: ["Tutorial de maquillatge", "Skincare bàsic", "Cura del cabell", "Consells de bellesa"],
@@ -82,6 +86,7 @@ const industryContent = {
     },
     technology: {
         name: "Tecnologia",
+        strategyTip: "Explica beneficis pràctics amb demostracions per generar confiança en clients tecnològics.",
         ideas: {
             promotional: ["Llançament de producte", "Descompte en tecnologia", "Pack especial", "Oferta limitada"],
             educational: ["Tutorial tecnològic", "Com usar", "Comparació de productes", "Consells tecnològics"],
@@ -102,6 +107,7 @@ const industryContent = {
     },
     education: {
         name: "Educació",
+        strategyTip: "Combina testimonis amb consells pràctics per augmentar la confiança dels estudiants.",
         ideas: {
             promotional: ["Inscripció oberta", "Descompte en cursos", "Beca especial", "Promo semestral"],
             educational: ["Lliçó del dia", "Consells d'estudi", "Explicació de tema", "Consell acadèmic"],
@@ -122,6 +128,7 @@ const industryContent = {
     },
     "real-estate": {
         name: "Immobiliari",
+        strategyTip: "Enfoca't en la ubicació i els beneficis locals quan comparteixis propietats.",
         ideas: {
             promotional: ["Propietat destacada", "Oferta especial", "Descompte per inversió", "Promo de temporada"],
             educational: ["Consells de compra", "Inversió immobiliària", "Hipoteques", "Tramitologia"],
@@ -142,6 +149,7 @@ const industryContent = {
     },
     marketing: {
         name: "Marketing",
+        strategyTip: "Utilitza dades simples per prioritzar canals que ofereixen el millor retorn ràpid.",
         ideas: {
             promotional: ["Servei destacat", "Descompte en estratègia", "Paquet especial", "Oferta limitada"],
             educational: ["Estratègia de marketing", "Consells SEO", "Xarxes socials", "Analítica"],
@@ -213,6 +221,185 @@ const templates = [
         description: "Per a stories amb impacte visual"
     }
 ];
+
+let reminders = [];
+let calendarSynced = false;
+let currentUser = null;
+let currentPlan = null;
+
+const subscriptionPlans = [
+    {
+        id: 'basic',
+        name: 'Pla bàsic',
+        price: '9,99€ / mes',
+        description: 'Inclou funcionalitats bàsiques com calendaris simples de contingut, recomanacions generals i accés limitat a recursos digitals.'
+    },
+    {
+        id: 'standard',
+        name: 'Pla estàndard',
+        price: '19,99€ / mes',
+        description: 'Inclou funcionalitats més completes de planificació, recomanacions més personalitzades i accés ampliat a plantilles i recursos.'
+    },
+    {
+        id: 'premium',
+        name: 'Pla premium',
+        price: '39,99€ / mes',
+        description: 'Inclou les funcionalitats més avançades, automatització ampliada, suport addicional i recursos premium adaptats al tipus de negoci, així com un seguiment personalitzat.'
+    }
+];
+
+function buildGoogleCalendarUrl(title, details, startDate, endDate) {
+    const format = date => date.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+    return `https://calendar.google.com/calendar/r/eventedit?text=${encodeURIComponent(title)}&details=${encodeURIComponent(details)}&dates=${format(startDate)}/${format(endDate)}`;
+}
+
+function syncCalendar() {
+    const sector = document.getElementById('sector-select').value;
+    if (!sector) {
+        alert('Selecciona un sector abans de sincronitzar amb Google Calendar.');
+        return;
+    }
+
+    const industry = industryContent[sector];
+    const now = new Date();
+    const startDate = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 10, 0, 0);
+    const endDate = new Date(startDate);
+    endDate.setHours(endDate.getHours() + 1);
+
+    const calendarUrl = buildGoogleCalendarUrl(
+        `Planificació ContentFlow - ${industry.name}`,
+        `Calendari generat per ContentFlow per al sector ${industry.name}.`,
+        startDate,
+        endDate
+    );
+
+    window.open(calendarUrl, '_blank');
+    calendarSynced = true;
+    document.getElementById('sync-status').textContent = `Sincronitzat amb Google Calendar - ${now.toLocaleTimeString('ca-ES')}`;
+}
+
+function openLoginModal() {
+    document.getElementById('auth-modal').style.display = 'flex';
+}
+
+function closeAuthModal() {
+    document.getElementById('auth-modal').style.display = 'none';
+}
+
+function loginUser() {
+    const email = document.getElementById('user-email').value.trim();
+    const selectedPlan = document.querySelector('input[name="subscription-plan"]:checked')?.value;
+
+    if (!email) {
+        alert('Introdueix el teu email per iniciar sessió.');
+        return;
+    }
+    if (!selectedPlan) {
+        alert('Selecciona un pla per continuar.');
+        return;
+    }
+
+    currentUser = { email };
+    currentPlan = subscriptionPlans.find(plan => plan.id === selectedPlan);
+    updateAccountStatus();
+    renderPlans();
+    closeAuthModal();
+    alert(`Sessió iniciada com ${email} i pla seleccionat: ${currentPlan.name}`);
+}
+
+function updateAccountStatus() {
+    document.getElementById('account-status').textContent = currentUser ? currentUser.email : 'No has iniciat sessió';
+    document.getElementById('plan-status').textContent = `Pla: ${currentPlan ? currentPlan.name : 'cap'}`;
+}
+
+function selectPlan(planId) {
+    if (!currentUser) {
+        alert('Inicia sessió abans de triar un pla.');
+        return;
+    }
+    currentPlan = subscriptionPlans.find(plan => plan.id === planId);
+    updateAccountStatus();
+    renderPlans();
+    alert(`Has seleccionat el ${currentPlan.name}`);
+}
+
+function renderPlans() {
+    const plansGrid = document.getElementById('plans-grid');
+    if (!plansGrid) {
+        return;
+    }
+
+    plansGrid.innerHTML = subscriptionPlans.map(plan => `
+        <div class="plan-card ${currentPlan?.id === plan.id ? 'selected' : ''}">
+            <h4>${plan.name}</h4>
+            <p class="plan-price">${plan.price}</p>
+            <p>${plan.description}</p>
+            <button class="btn btn-primary" onclick="selectPlan('${plan.id}')">${currentPlan?.id === plan.id ? 'Pla actiu' : 'Tria aquest pla'}</button>
+        </div>
+    `).join('');
+}
+
+function syncSocial(network) {
+    const networkName = network === 'Xarxa Social' ? 'una xarxa social' : network;
+    alert(`Sincronitzant amb ${networkName}. Aquesta opció simula la connexió amb la plataforma seleccionada.`);
+}
+
+function promptReminder() {
+    const title = prompt('Introdueix un títol per al recordatori:');
+    if (!title) {
+        return;
+    }
+
+    const date = prompt('Introdueix la data del recordatori (YYYY-MM-DD):');
+    if (!date) {
+        return;
+    }
+
+    const time = prompt('Introdueix l’hora del recordatori (HH:MM):');
+    if (!time) {
+        return;
+    }
+
+    const reminder = {
+        title,
+        date,
+        time,
+        id: Date.now()
+    };
+
+    reminders.push(reminder);
+    renderReminders();
+    alert('Recordatori afegit correctament. El veureu a la llista de recordatoris.');
+}
+
+function renderReminders() {
+    const remindersList = document.getElementById('reminders-list');
+    remindersList.innerHTML = '';
+
+    if (reminders.length === 0) {
+        remindersList.innerHTML = '<p class="empty-state">Cap recordatori creat encara.</p>';
+        return;
+    }
+
+    reminders.forEach(reminder => {
+        const reminderEl = document.createElement('div');
+        reminderEl.className = 'reminder-item';
+        reminderEl.innerHTML = `
+            <div>
+                <h4>${reminder.title}</h4>
+                <p>${reminder.date} a ${reminder.time}</p>
+            </div>
+            <span class="reminder-status">Actiu</span>
+        `;
+        remindersList.appendChild(reminderEl);
+    });
+}
+
+function renderAnalytics() {
+    document.getElementById('metric-views').textContent = '3.240';
+    document.getElementById('metric-engagement').textContent = '420';
+    document.getElementById('metric-published').textContent = '12';
+}
 
 // Gestió de navegació de seccions
 document.querySelectorAll('.nav-btn').forEach(btn => {
@@ -349,6 +536,7 @@ function generateIdeas(businessType, contentType) {
                 contentType === 'entertaining' ? 'd\'entreteniment' : 
                 contentType === 'testimonial' ? 'de testimoni' :
                 contentType === 'behind-the-scenes' ? 'darrere de les càmeres' : 'de consell'}</p>
+            <div class="idea-strategy">Consell estratègic: ${industry.strategyTip || 'Coneix el teu públic i adapta el format segons el canal.'}</div>
             <div class="idea-tips">
                 <strong>Consell:</strong> Publica aquesta idea en horari de major activitat a les xarxes
             </div>
@@ -474,6 +662,9 @@ document.querySelectorAll('.step-header').forEach(header => {
 // Renderitzar plantilles al carregat
 document.addEventListener('DOMContentLoaded', function() {
     renderTemplates('all');
+    renderAnalytics();
+    renderPlans();
+    updateAccountStatus();
     
     // Simular que hi ha contingut guardat
     console.log('ContentFlow carregat correctament');

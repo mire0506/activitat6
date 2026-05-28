@@ -19,6 +19,7 @@
                 <button class="nav-btn" data-section="calendar">📅 Calendari</button>
                 <button class="nav-btn" data-section="ideas">💡 Idees</button>
                 <button class="nav-btn" data-section="templates">🎨 Plantilles</button>
+                <button class="nav-btn" data-section="education">📚 Formació</button>
                 <button class="nav-btn" data-section="guide">📖 Guia</button>
             </nav>
         </aside>
@@ -28,8 +29,17 @@
             <!-- Secció Dashboard -->
             <section id="dashboard" class="section active">
                 <header class="section-header">
-                    <h2>Benvingut a ContentFlow</h2>
-                    <p>La plataforma que genera contingut per a tu</p>
+                    <div>
+                        <h2>Benvingut a ContentFlow</h2>
+                        <p>La plataforma que genera contingut per a tu</p>
+                    </div>
+                    <div class="user-actions">
+                        <div class="account-summary">
+                            <span id="account-status">No has iniciat sessió</span>
+                            <strong id="plan-status">Pla: cap</strong>
+                        </div>
+                        <button class="btn btn-secondary" onclick="openLoginModal()">Iniciar sessió</button>
+                    </div>
                 </header>
 
                 <div class="welcome-grid">
@@ -81,6 +91,59 @@
                         </div>
                     </div>
                 </div>
+
+                <div class="dashboard-grid">
+                    <div class="metric-card">
+                        <h4>Sincronització amb Google Calendar</h4>
+                        <p>Connecta la teva planificació amb Google Calendar per gestionar les publicacions des de qualsevol lloc.</p>
+                        <button class="btn btn-secondary" onclick="syncCalendar()">Sincronitzar amb Google Calendar</button>
+                        <p id="sync-status" class="small-note">No sincronitzat</p>
+                    </div>
+                    <div class="metric-card">
+                        <h4>Feedback i evolució</h4>
+                        <p>Millorem la plataforma amb el retorn real dels usuaris MVP per adaptar-la cada setmana.</p>
+                    </div>
+                    <div class="metric-card">
+                        <h4>Actualització constant</h4>
+                        <p>Plantilles i continguts s'actualitzen contínuament per seguir el mercat digital.</p>
+                    </div>
+                    <div class="metric-card">
+                        <h4>Eines d'analítica simplificades</h4>
+                        <p>Visualitza resultats bàsics com visualitzacions i interaccions sense necessitat de coneixements tècnics.</p>
+                    </div>
+                </div>
+
+                <div class="analytics-overview">
+                    <h3>Analítica bàsica</h3>
+                    <div class="analytics-grid">
+                        <div class="analytics-card">
+                            <h4>Visualitzacions</h4>
+                            <p id="metric-views">3.240</p>
+                        </div>
+                        <div class="analytics-card">
+                            <h4>Interaccions</h4>
+                            <p id="metric-engagement">420</p>
+                        </div>
+                        <div class="analytics-card">
+                            <h4>Continguts publicats</h4>
+                            <p id="metric-published">12</p>
+                        </div>
+                    </div>
+                    <div class="social-sync-panel">
+                        <h4>Sincronitza amb xarxes socials</h4>
+                        <p>Exporta o vincula la teva planificació amb Instagram o altres xarxes socials.</p>
+                        <div class="social-sync-buttons">
+                            <button class="btn btn-secondary" onclick="syncSocial('Instagram')">Sincronitzar amb Instagram</button>
+                            <button class="btn btn-secondary" onclick="syncSocial('Facebook')">Sincronitzar amb Facebook</button>
+                            <button class="btn btn-secondary" onclick="syncSocial('Xarxa Social')">Sincronitzar amb qualsevol xarxa</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="plans-section">
+                    <h3>Plans i subscripció</h3>
+                    <div class="plans-grid" id="plans-grid"></div>
+                </div>
             </section>
 
             <!-- Secció Calendari -->
@@ -105,6 +168,8 @@
                             <option value="marketing">Marketing</option>
                         </select>
                         <button id="generate-calendar-btn" class="btn btn-primary">Generar Calendari</button>
+                        <button id="sync-calendar-btn" class="btn btn-secondary" onclick="syncCalendar()">Sincronitzar amb Google Calendar</button>
+                        <button id="add-reminder-btn" class="btn btn-secondary" onclick="promptReminder()">Afegeix recordatori</button>
                     </div>
                 </div>
 
@@ -121,6 +186,10 @@
                     <div class="calendar-tasks">
                         <h3>Publicacions Programades</h3>
                         <div id="tasks-list" class="tasks-list"></div>
+                        <div class="reminders-panel">
+                            <h4>Recordatoris</h4>
+                            <div id="reminders-list" class="tasks-list"></div>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -174,6 +243,51 @@
 
                 <div id="ideas-output" class="ideas-container" style="display: none;">
                     <div id="ideas-grid" class="ideas-grid"></div>
+                </div>
+            </section>
+
+            <!-- Secció de Formació -->
+            <section id="education" class="section">
+                <header class="section-header">
+                    <h2>Formació Bàsica</h2>
+                    <p>Introducció al funcionament de les xarxes socials per a perfils amb poca experiència digital</p>
+                </header>
+
+                <div class="education-content">
+                    <div class="education-module highlight-module">
+                        <h3>Com funciona Instagram?</h3>
+                        <p>Instagram és una plataforma visual basada en imatges, stories i reels. És ideal per a marques que volen mostrar productes i experiències de manera ràpida.</p>
+                    </div>
+                    <div class="education-module highlight-module">
+                        <h3>Com funciona Facebook?</h3>
+                        <p>Facebook connecta amb una audiència més amplia i permet combinar publicacions, esdeveniments i anuncis per atraure clients locals.</p>
+                    </div>
+                    <div class="education-module highlight-module">
+                        <h3>Com funciona LinkedIn?</h3>
+                        <p>LinkedIn és ideal per a b2b i per mostrar l’experiència de l’empresa, els testimonis i el contingut professional.</p>
+                    </div>
+                    <div class="education-module highlight-module">
+                        <h3>Com funciona TikTok?</h3>
+                        <p>TikTok destaca pels vídeos curts, originals i virals. És una bona opció per captar l'atenció amb contingut creatiu.</p>
+                    </div>
+                </div>
+
+                <div class="education-courses">
+                    <h3>Cursos destacats</h3>
+                    <div class="course-grid">
+                        <div class="course-card course-card-primary">
+                            <h4>Curs ràpid: Creació de contingut</h4>
+                            <p>Aprèn a fer publicacions d’alt impacte en menys de 30 minuts.</p>
+                        </div>
+                        <div class="course-card course-card-secondary">
+                            <h4>Masterclass Instagram</h4>
+                            <p>Dissenya stories i reels que generin interacció i fidelització.</p>
+                        </div>
+                        <div class="course-card course-card-tertiary">
+                            <h4>Webinar d’estratègia digital</h4>
+                            <p>Descobreix com planificar campanyes amb objectius clars i mesurables.</p>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -311,6 +425,32 @@
                 </div>
             </section>
         </main>
+    </div>
+
+    <!-- Modal d'inici de sessió i plans -->
+    <div id="auth-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeAuthModal()">×</button>
+            <h2 id="modal-title">Inicia sessió i tria el teu pla</h2>
+            <div class="auth-body">
+                <div class="auth-field">
+                    <label for="user-email">Email</label>
+                    <input type="email" id="user-email" placeholder="exemple@correu.cat">
+                </div>
+                <div class="auth-field">
+                    <label>Selecciona el pla</label>
+                    <div class="plan-options">
+                        <label><input type="radio" name="subscription-plan" value="basic"> Pla bàsic - 9,99€/mes</label>
+                        <label><input type="radio" name="subscription-plan" value="standard"> Pla estàndard - 19,99€/mes</label>
+                        <label><input type="radio" name="subscription-plan" value="premium"> Pla premium - 39,99€/mes</label>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-secondary" onclick="closeAuthModal()">Tancar</button>
+                <button class="btn btn-primary" onclick="loginUser()">Guardar</button>
+            </div>
+        </div>
     </div>
 
     <!-- Modal per a les plantilles -->

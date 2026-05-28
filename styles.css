@@ -186,6 +186,344 @@ body {
     gap: 20px;
 }
 
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.account-summary {
+    text-align: right;
+}
+
+.account-summary span {
+    display: block;
+    color: var(--light-text);
+    font-size: 14px;
+}
+
+.account-summary strong {
+    display: block;
+    color: var(--dark-text);
+    font-weight: 700;
+}
+
+.plans-section {
+    margin-top: 30px;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.plan-card {
+    background: var(--light-bg);
+    padding: 24px;
+    border-radius: 14px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+}
+
+.plan-card.selected {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.plan-card h4 {
+    margin-bottom: 10px;
+    color: var(--dark-text);
+}
+
+.plan-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.auth-body {
+    padding: 0 30px 20px;
+}
+
+.auth-field {
+    margin-bottom: 18px;
+}
+
+.auth-field label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--dark-text);
+    font-weight: 600;
+}
+
+.auth-field input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.plan-options {
+    display: grid;
+    gap: 12px;
+}
+
+.plan-options label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--dark-text);
+}
+
+.modal-actions {
+    padding: 20px 30px;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    border-top: 1px solid var(--border-color);
+}
+
+.metric-card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    border-left: 4px solid var(--secondary-color);
+}
+
+.metric-card h4 {
+    margin-bottom: 10px;
+    color: var(--dark-text);
+}
+
+.metric-card p {
+    color: var(--light-text);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.education-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.education-module {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.education-module h3 {
+    margin-bottom: 12px;
+    color: var(--dark-text);
+}
+
+.education-module p {
+    color: var(--light-text);
+    line-height: 1.6;
+}
+
+.reminders-panel {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f1f5f9;
+    border-radius: 12px;
+    border: 1px dashed var(--border-color);
+}
+
+.reminders-panel h4 {
+    margin-bottom: 12px;
+    color: var(--dark-text);
+}
+
+.reminders-list {
+    display: grid;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.reminder-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+}
+
+.reminder-item h4 {
+    margin: 0 0 4px;
+    font-size: 15px;
+}
+
+.reminder-item p {
+    margin: 0;
+    color: var(--light-text);
+    font-size: 13px;
+}
+
+.reminder-status {
+    background: #dcfce7;
+    color: #166534;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.empty-state {
+    color: var(--light-text);
+    font-size: 14px;
+    text-align: center;
+}
+
+.small-note {
+    margin-top: 10px;
+    color: var(--light-text);
+    font-size: 13px;
+}
+
+.analytics-overview {
+    background: var(--white);
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.analytics-overview h3 {
+    margin-bottom: 20px;
+    color: var(--dark-text);
+}
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.analytics-card {
+    padding: 20px;
+    border-radius: 12px;
+    background: var(--light-bg);
+    border: 1px solid var(--border-color);
+}
+
+.analytics-card h4 {
+    margin-bottom: 10px;
+    color: var(--dark-text);
+}
+
+.analytics-card p {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.social-sync-panel {
+    margin-top: 24px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #ecfdf5;
+    border: 1px solid #d1fae5;
+}
+
+.social-sync-panel h4 {
+    margin-bottom: 10px;
+    color: #14532d;
+}
+
+.social-sync-panel p {
+    margin-bottom: 16px;
+    color: #166534;
+    font-size: 14px;
+}
+
+.social-sync-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.education-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.highlight-module {
+    border: 2px solid rgba(59, 130, 246, 0.15);
+    background: linear-gradient(180deg, #ffffff 0%, #eff6ff 100%);
+}
+
+.education-courses {
+    margin-top: 30px;
+}
+
+.education-courses h3 {
+    margin-bottom: 18px;
+    color: var(--dark-text);
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.course-card {
+    padding: 24px;
+    border-radius: 16px;
+    color: white;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.course-card h4 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.course-card p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.course-card-primary {
+    background: linear-gradient(135deg, #0ea5e9, #22d3ee);
+}
+
+.course-card-secondary {
+    background: linear-gradient(135deg, #9333ea, #f472b6);
+}
+
+.course-card-tertiary {
+    background: linear-gradient(135deg, #f59e0b, #fb923c);
+}
+
 .setup-step {
     display: flex;
     gap: 20px;
@@ -471,6 +809,16 @@ body {
     color: var(--light-text);
     line-height: 1.5;
     margin-bottom: 15px;
+}
+
+.idea-strategy {
+    background: rgba(255, 255, 255, 0.7);
+    border-left: 4px solid var(--secondary-color);
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    color: var(--dark-text);
+    font-size: 13px;
 }
 
 .idea-tips {
